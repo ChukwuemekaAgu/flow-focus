@@ -5,10 +5,10 @@
   "description": "My Electron application description",
   "main": ".vite/build/main.js",
   "scripts": {
-    "start": "electron-forge start",
+    "start": "node init && electron-forge start",
     "package": "electron-forge package",
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "make": "electron-forge make",
     "publish": "electron-forge publish",
     "lint": "eslint --ext .ts,.tsx ."
@@ -56,8 +56,10 @@
   },
   "license": "MIT",
   "dependencies": {
+    "dotenv": "^8.2.0",
     "electron-app": "^1.0.0",
     "electron-squirrel-startup": "^1.0.1",
+    "node-fetch": "^3.3.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.1.3"
